@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-TW"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>IG免費健檢｜諮詢表單</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500&display=swap');
+:root{--navy:#1a2744;--cream:#f8f4ee;--gold:#c9a96e;--gold2:#e8d5b0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);font-family:'Noto Serif TC',serif;color:#2d2d2d;min-height:100vh}
+.hd{background:var(--navy);padding:40px 24px 32px;text-align:center}
+.tag{font-size:11px;color:var(--gold);letter-spacing:2.5px;font-style:italic;margin-bottom:10px}
+h1{color:#fff;font-size:21px;font-weight:300;letter-spacing:2px;line-height:1.6}
+.ln{width:32px;height:1px;background:var(--gold);margin:12px auto;opacity:.6}
+.sub{color:var(--gold2);font-size:11px;opacity:.75}
+.wrap{max-width:460px;margin:0 auto;padding:26px 18px 60px}
+.fb.hide{display:none}
+.sec{font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin:24px 0 12px;display:flex;align-items:center;gap:8px}
+.sec::after{content:'';flex:1;height:1px;background:var(--gold2);opacity:.5}
+.fd{margin-bottom:18px}
+.fd label{display:block;font-size:13px;color:var(--navy);margin-bottom:6px;line-height:1.5}
+.r{color:var(--gold);margin-left:2px}
+.fd input[type=text],.fd textarea{width:100%;padding:10px 13px;border:1px solid #ddd;border-radius:2px;font-family:'Noto Serif TC',serif;font-size:13px;background:#fff;outline:none}
+.fd input[type=text]:focus,.fd textarea:focus{border-color:var(--gold)}
+.fd textarea{min-height:78px;resize:vertical;line-height:1.7}
+.opt{display:flex;align-items:flex-start;gap:10px;padding:10px 13px;border:1px solid #e8e8e8;border-radius:2px;background:#fff;margin-bottom:7px;cursor:pointer}
+.opt input{margin-top:2px;accent-color:var(--gold);flex-shrink:0}
+.opt span{font-size:13px;line-height:1.5}
+.sb{display:block;width:100%;padding:14px;background:var(--navy);color:#fff;border:none;font-family:'Noto Serif TC',serif;font-size:13px;letter-spacing:2.5px;cursor:pointer;margin-top:32px}
+.note{text-align:center;font-size:11px;color:#aaa;margin-top:12px;line-height:1.8}
+.ok{display:none;text-align:center;padding:60px 20px}
+.ok.show{display:block}
+.ok-ic{width:50px;height:50px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-size:20px}
+.ok h2{font-size:19px;font-weight:300;color:var(--navy);margin-bottom:10px}
+.ok p{font-size:13px;color:#aaa;line-height:1.9}
+</style></head><body>
+<div class="hd">
+<div class="tag">Consultation Intake</div>
+<h1>IG免費健檢｜諮詢表單</h1>
+<div class="ln"></div>
+<div class="sub">填寫完畢後，老師會在 24 小時內與您聯繫 ✨</div>
+</div>
+<div class="wrap">
+<div class="fb" id="fb">
+<div class="sec">基本資料</div>
+<div class="fd"><label>您的姓名（暱稱即可）<span class="r">*</span></label><input type="text" id="f1" placeholder="例：小玲"></div>
+<div class="fd"><label>您的 IG 帳號<span class="r">*</span></label><input type="text" id="f2" placeholder="例：@yourname"></div>
+<div class="sec">您的現況</div>
+<div class="fd"><label>您目前做哪種身心靈服務？有在經營 IG 嗎？<span class="r">*</span></label><textarea id="f3" placeholder="例：我做塔羅牌占卜，有 IG 帳號但很少發文..."></textarea></div>
+<div class="fd"><label>您希望透過 IG 達到什麼目標？<span class="r">*</span></label><textarea id="f4" placeholder="例：希望每個月穩定有 3～5 萬的線上收入..."></textarea></div>
+<div class="sec">卡關與工具</div>
+<div class="fd"><label>目前在 IG 變現上，覺得最卡關的是哪個環節？（可複選）<span class="r">*</span></label><label class="opt"><input type="checkbox" name="f5" value="不知道要發什麼內容"><span>不知道要發什麼內容</span></label><label class="opt"><input type="checkbox" name="f5" value="有在發文但沒人互動"><span>有在發文但沒人互動</span></label><label class="opt"><input type="checkbox" name="f5" value="有流量但轉不成客人"><span>有流量但轉不成客人</span></label><label class="opt"><input type="checkbox" name="f5" value="不知道如何定價或包裝服務"><span>不知道如何定價或包裝服務</span></label><label class="opt"><input type="checkbox" name="f5" value="根本不知道從哪裡開始"><span>根本不知道從哪裡開始</span></label></div>
+<div class="fd"><label>為了經營網路事業，目前付費訂閱哪些工具？（可複選）<span class="r">*</span></label><label class="opt"><input type="checkbox" name="f6" value="Canva"><span>Canva</span></label><label class="opt"><input type="checkbox" name="f6" value="ChatGPT /GEMINI / Claude/ 其他AI工具"><span>ChatGPT /GEMINI / Claude/ 其他AI工具</span></label><label class="opt"><input type="checkbox" name="f6" value="剪映"><span>剪映</span></label><label class="opt"><input type="checkbox" name="f6" value="不太會使用這些工具"><span>不太會使用這些工具</span></label><label class="opt"><input type="checkbox" name="f6" value="其他"><span>其他</span></label></div>
+<div class="fd"><label>您有上過其他相關課程或教練課嗎？</label><textarea id="f7" placeholder="例：上過某某老師的IG課，或沒有..."></textarea></div>
+<div class="sec">基本背景</div>
+<div class="fd"><label>目前年齡<span class="r">*</span></label><label class="opt"><input type="radio" name="f8" value="26–30"><span>26–30</span></label><label class="opt"><input type="radio" name="f8" value="31–35"><span>31–35</span></label><label class="opt"><input type="radio" name="f8" value="36–40"><span>36–40</span></label><label class="opt"><input type="radio" name="f8" value="41–45"><span>41–45</span></label><label class="opt"><input type="radio" name="f8" value="45 以上"><span>45 以上</span></label></div>
+<div class="fd"><label>目前月收入狀況(主業+副業總收入)<span class="r">*</span></label><label class="opt"><input type="radio" name="f9" value="< NTD 3萬／月"><span>< NTD 3萬／月</span></label><label class="opt"><input type="radio" name="f9" value="NTD 3萬～6萬／月"><span>NTD 3萬～6萬／月</span></label><label class="opt"><input type="radio" name="f9" value="NTD 6萬～10萬／月"><span>NTD 6萬～10萬／月</span></label><label class="opt"><input type="radio" name="f9" value="> NTD 10萬／月"><span>> NTD 10萬／月</span></label></div>
+<div class="fd"><label>簡單說明你想達到的目標(例如：月收入數字/取代全職？)<span class="r">*</span></label><input type="text" id="f20" placeholder="Ex:月入10萬...變成全職..."></div>
+<div class="sec">投入意願</div>
+<div class="fd"><label>如果我可以陪你做好工作流程，打造屬於你的作業SOP，客製化你長達5-10年的變現系統——你願意投入？<span class="r">*</span></label><label class="opt"><input type="radio" name="f10" value="非常願意，我準備好了（有至少台幣三萬以上可投資）"><span>非常願意，我準備好了（有至少台幣三萬以上可投資）</span></label><label class="opt"><input type="radio" name="f10" value="想先了解看看（預算有限但認真考慮中）"><span>想先了解看看（預算有限但認真考慮中）</span></label><label class="opt"><input type="radio" name="f10" value="我不會想投資（預算暫時有困難）"><span>我不會想投資（預算暫時有困難）</span></label></div>
+<div class="fd"><label>如果適合，您可以何時開始？<span class="r">*</span></label><label class="opt"><input type="radio" name="f11" value="馬上開始"><span>馬上開始</span></label><label class="opt"><input type="radio" name="f11" value="一個月內"><span>一個月內</span></label><label class="opt"><input type="radio" name="f11" value="一到三個月後"><span>一到三個月後</span></label></div>
+<button class="sb" onclick="go()">送出預約申請</button>
+<div class="note">老師收到後會在 48 小時內透過您的 IG 與您聯繫<br>名額有限，填完請耐心等候 🙏</div>
+</div>
+<div class="ok" id="ok">
+<div class="ok-ic">✦</div>
+<h2>已收到您的申請</h2>
+<div class="ln"></div>
+<p>感謝您的填寫 🌸<br>老師會在 48 小時內透過您的 IG 與您聯繫<br>請保持 IG 訊息通知開啟</p>
+</div>
+</div>
+<script>
+function go(){
+const f1=document.getElementById('f1').value.trim();
+const f2=document.getElementById('f2').value.trim();
+const f3=document.getElementById('f3').value.trim();
+const f4=document.getElementById('f4').value.trim();
+const f5=[...document.querySelectorAll('input[name="f5"]:checked')].map(x=>x.value).join(', ');
+const f6=[...document.querySelectorAll('input[name="f6"]:checked')].map(x=>x.value).join(', ');
+const f7=document.getElementById('f7').value.trim();
+const f8e=document.querySelector('input[name="f8"]:checked');
+const f9e=document.querySelector('input[name="f9"]:checked');
+const f20=document.getElementById('f20').value.trim();
+const f10e=document.querySelector('input[name="f10"]:checked');
+const f11e=document.querySelector('input[name="f11"]:checked');
+if(!f1){alert('請填寫：您的姓名（暱稱即可）');return;}
+if(!f2){alert('請填寫：您的 IG 帳號');return;}
+if(!f3){alert('請填寫：您目前做哪種身心靈服務？有在經營 IG 嗎？');return;}
+if(!f4){alert('請填寫：您希望透過 IG 達到什麼目標？');return;}
+if(!f5){alert('請填寫：目前在 IG 變現上，覺得最卡關的是哪個環節？（可複選）');return;}
+if(!f6){alert('請填寫：為了經營網路事業，目前付費訂閱哪些工具？（可複選）');return;}
+if(!f8e){alert('請填寫：目前年齡');return;}
+if(!f9e){alert('請填寫：目前月收入狀況(主業+副業總收入)');return;}
+if(!f20){alert('請填寫：簡單說明你想達到的目標(例如：月收入數字/取代全職？)');return;}
+if(!f10e){alert('請填寫：如果我可以陪你做好工作流程，打造屬於你的作業SOP，客製化你長達5-10年的變現系統——你願意投入？');return;}
+if(!f11e){alert('請填寫：如果適合，您可以何時開始？');return;}
+
+fetch('https://script.google.com/macros/s/AKfycbzEPH42WSnLCywIK8HHAzqLpILCEq_u0rC9ZiLZQ4QuSr_h6Dhjww7mypoydnkLvEWQ/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({'您的姓名（暱稱即可）':f1,
+'您的 IG 帳號':f2,
+'您目前做哪種身心靈服務？有在經營 IG 嗎？':f3,
+'您希望透過 IG 達到什麼目標？':f4,
+'目前在 IG 變現上，覺得最卡關的是哪個環節？（可複選）':f5,
+'為了經營網路事業，目前付費訂閱哪些工具？（可複選）':f6,
+'您有上過其他相關課程或教練課嗎？':f7,
+'目前年齡':f8e?f8e.value:'',
+'目前月收入狀況(主業+副業總收入)':f9e?f9e.value:'',
+'簡單說明你想達到的目標(例如：月收入數字/取代全職？)':f20,
+'如果我可以陪你做好工作流程，打造屬於你的作業SOP，客製化你長達5-10年的變現系統——你願意投入？':f10e?f10e.value:'',
+'如果適合，您可以何時開始？':f11e?f11e.value:'',
+})}).finally(()=>{document.getElementById('fb').classList.add('hide');document.getElementById('ok').classList.add('show');});
+}
+</script></body></html>
